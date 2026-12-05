@@ -9515,7 +9515,7 @@ p {
   /* changes flex-direction in vertical */
   align-items: center;
   transition: left 0.8s cubic-bezier(1, 0, 0, 1);
-  top: -53.75rem;
+  top: -53.1rem;
 }
 .navigation--2 {
   position: relative;
@@ -9530,7 +9530,7 @@ p {
   /* changes flex-direction in vertical */
   align-items: center;
   transition: left 0.8s cubic-bezier(1, 0, 0, 1);
-  top: -53.75rem;
+  top: -53.1rem;
 }
 @media screen and (max-width: 450px) {
   .navigation--2 {
