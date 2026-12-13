@@ -1,5 +1,5 @@
 
-<div class="margin--left-8rem main-content">
+<div class="main-content">
     <div class="bg-warning p-5" *ngIf="message">{{message}}</div>
 
     <div *ngIf="dataLoaded">
@@ -25,6 +25,9 @@
             </div>
             <div class="toc-line toc-line-border">
                 <a [routerLink]="['/overview','service-contract-price']">Preis vereinbaren</a>
+            </div>
+            <div class="toc-line toc-line-border">
+                <a [routerLink]="['/overview','invoice']">Rechnungen</a>
             </div>
         </div>
     </div>
